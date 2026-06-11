@@ -1,0 +1,170 @@
+[
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/layout_activity_quiz3.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/layout/activity_quiz3.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_q4.jpg.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/q4.jpg"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/anim_wink_scale.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/anim/wink_scale.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/anim_bounce.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/anim/bounce.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/layout_activity_score.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/layout/activity_score.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/anim_fadein.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/anim/fadein.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/xml_backup_rules.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/anim_pulse.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/anim/pulse.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_q1.jpg.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/q1.jpg"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/layout_activity_quiz1.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/layout/activity_quiz1.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_ic_baseline_person_24.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/ic_baseline_person_24.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_logoo.jpg.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/logoo.jpg"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/anim_talk.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/anim/talk.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_q3.jpg.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/q3.jpg"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/anim_shake.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/anim/shake.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/anim_head_shake.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/anim/head_shake.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/layout_activity_quiz4.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/layout/activity_quiz4.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_ic_baseline_lock_24.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/ic_baseline_lock_24.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/layout_activity_quiz2.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/layout/activity_quiz2.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_q5.jpg.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/q5.jpg"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_ic_baseline_mail_24.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/ic_baseline_mail_24.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/layout_activity_register.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/anim_rotate.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/anim/rotate.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_logo.png.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/logo.png"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/layout_activity_quiz5.xml.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/layout/activity_quiz5.xml"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.quizapp_elkamili.app-debug-31:/drawable_q2.jpg.flat",
+        "source": "com.example.quizapp_elkamili.app-main-33:/drawable/q2.jpg"
+    }
+]
